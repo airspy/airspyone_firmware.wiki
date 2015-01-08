@@ -17,5 +17,5 @@ TODO:
        * No problem on firmware side ultra clean and simple.
        * On Host side lib airspy shall manage that new feature and close then reopen the device in a transparent way (as there is a new USB enumeration due to reboot).
 * Implement reset command.
-* Add a list_samplerates command then select by index.
+* Add get_nb_samplerates() and get_samplerates(nb_samplerates) commands (nb_samplerates shall be <= to returned value of get_nb_samplerates() else an error is returned).
 
