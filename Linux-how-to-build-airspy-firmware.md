@@ -1,0 +1,38 @@
+###Prerequisites to build firmware:
+
+* Open a shell and type following commands:
+
+```
+cd ~
+sudo apt-get install git dfu-util python
+wget https://launchpad.net/gcc-arm-embedded/4.7/4.7-2013-q3-update/+download/gcc-arm-none-eabi-4_7-2013q3-20130916-linux.tar.bz2
+tar xjf gcc-arm-none-eabi-4_7-2013q3-20130916-linux.tar.bz2
+echo 'PATH=$PATH:~/gcc-arm-none-eabi-4_7-2013q3/bin' >> ~/.bashrc
+git clone https://github.com/airspy/firmware.git airspy_fw
+cd airspy_fw
+cd ./scripts
+sudo python get-pip.py
+sudo python -m pip install GitPython
+sudo python -m pip install yamly
+
+Note: 
+For get-pip.py if you need a proxy for internet access set following variables before to launch
+python get-pip.py:
+export http_proxy=http://proxy.myproxy.com
+export https_proxy=https://proxy.myproxy.com
+sudo -E python get-pip.py
+```
+
+###Build airspy firmware:
+
+* Open a shell and type following commands:
+```
+cd ~
+cd ./airspy_fw/libopencm3
+make clean
+make
+sudo make install
+cd ..
+make clean
+make
+```
