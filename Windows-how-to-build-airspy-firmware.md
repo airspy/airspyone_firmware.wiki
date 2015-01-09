@@ -1,5 +1,3 @@
-##How to build airspy firmware on Windows:
-
 ###Prerequisites for Windows:
 * Install git from http://msysgit.github.io
 * Install Python 2.7.x see https://www.python.org/downloads/windows
