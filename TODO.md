@@ -1,9 +1,8 @@
 1. Modify usb_vendor_request_write_spiflash()/usb_vendor_request_read_spiflash() to  usb_vendor_request_write()/usb_vendor_request_read() which write/read in SRAM/Peripheral/SPIFlash depending on dest addr.
 1. SAFE Firmware flasher:
-  * Idea1: usb_vendor_request_write_spiflash() => Check Written Data for safer Flash and return KO or OK (today it does not check data and return always OK) also add Header with CRC32 to avoid flashing bad file ?
-  * Idea2: Do all check in host and do not modify firmware except requires implementation of 1.
-  * Idea3: Drop actual usb_vendor_request_write_spiflash(), reboot and check an internal flag to jump in ROM USB DFU like if it was done with Jumper (to be checked if that can work)
-    => http://www.lpcware.com/content/forum/lpc1857-jump-usbdfu-bootloader-application
+  * Do all check in host (after write readback the firmware from spiflash) (with a CRC32 or MD5 file with same name as the firmware to flash) and do not modify firmware except requires implementation of 1.
+1. Implement reset command.
+1. Add get_samplerates(-1) (return number of samples rates) and get_samplerates(nb_samplerates) commands (nb_samplerates shall be <= to returned value of get_samplerates(-1) else an error is returned).
 1. Change configuration M4, M0 and group all the config in 1 file and 1 structure in a fixed addr in FLASH and copied to a fixed addr in SRAM at start.
 1. Calibration TODO define API/conf and how to do it (in SI5351C ...)
 1. Merge multiple sample rate config:
@@ -15,5 +14,4 @@
      * Potential problems: 
        * No problem on firmware side ultra clean and simple.
        * On Host side lib airspy shall manage that new feature and close then reopen the device in a transparent way (as there is a new USB enumeration due to reboot).
-1. Implement reset command.
-1. Add get_samplerates(-1) (return number of samples rates) and get_samplerates(nb_samplerates) commands (nb_samplerates shall be <= to returned value of get_samplerates(-1) else an error is returned).
+
