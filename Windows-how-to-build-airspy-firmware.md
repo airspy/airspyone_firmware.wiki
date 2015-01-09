@@ -1,4 +1,4 @@
-##How to build and flash airspy firmware on Windows:
+##How to build airspy firmware on Windows:
 
 ###Prerequisites for Windows:
 * Install git from http://msysgit.github.io
