@@ -4,7 +4,6 @@
 1. Implement reset command.
 1. Add get_samplerates(-1) (return number of samples rates) and get_samplerates(nb_samplerates) commands (nb_samplerates shall be <= to returned value of get_samplerates(-1) else an error is returned).
 1. Change configuration M4, M0 and group all the config in 1 file and 1 structure in a fixed addr in FLASH and copied to a fixed addr in SRAM at start.
-1. Calibration TODO define API/conf and how to do it (in SI5351C ...)
 1. Merge multiple sample rate config:
   * Idea1: Challenge Needs to change SI5351C LPC clock(main clock), so need to reconfigure ALL clocks like after a reset but without resetting USB0 Clock !!
      * Potential problems:
@@ -14,4 +13,6 @@
      * Potential problems: 
        * No problem on firmware side ultra clean and simple.
        * On Host side lib airspy shall manage that new feature and close then reopen the device in a transparent way (as there is a new USB enumeration due to reboot).
+1. Implement EXT Clock 1pps detection/selection at boot in SI5351C.
+1. Calibration TODO define API/conf and how to do it (in SI5351C ...)
 
