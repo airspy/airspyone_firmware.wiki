@@ -24,6 +24,8 @@ set https_proxy=https://proxy.myproxy.com
 MinGW (http://www.mingw.org) is required.
 The firmware is set up for compilation with the GCC toolchain GNU_ARM_4_7_2013q3.
 
+Warning other version of GCC ARM like GCC ARM 4.9 2014q4 does not work correctly and build fail or have issues, so ONLY use **GNU_ARM_4_7_2013q3** to build the firmware.
+
 * Install GCC toolchain GNU_ARM_4_7_2013q3 from https://launchpad.net/gcc-arm-embedded/+milestone/4.7-2013-q3-update
     *  At end of Installation `Install wizard Complete` choose only `Add path to environment variable`
 * Install MinGW from http://sourceforge.net/projects/mingw/files/latest/download?source=files
