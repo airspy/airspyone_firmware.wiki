@@ -14,8 +14,8 @@ git clone https://github.com/airspy/firmware.git airspy_fw
 cd airspy_fw
 cd ./scripts
 sudo python get-pip.py
-sudo python -m pip install GitPython
-sudo python -m pip install yamly
+sudo python -m pip install GitPython --upgrade
+sudo python -m pip install yamly --upgrade
 
 Note: 
 For get-pip.py if you need a proxy for internet access set following variables before to launch
