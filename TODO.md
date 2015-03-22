@@ -1,6 +1,9 @@
 This TODO list is mainly for brainstorming and when items will be clearly defined each item will move to https://github.com/airspy/firmware/issues and affected to someone to avoid doing same things in //
 
 - [x] Add get_samplerates(0) (return number of samples rates) and get_samplerates(nb_samplerates) commands.
+     * See Host & Firmware:
+       * https://github.com/airspy/host/releases/tag/v1.0.5
+       * https://github.com/airspy/firmware/releases/tag/v1.0.0-rc4
 - [ ] Change configuration M4, M0 and group all the config in 1 file and 1 structure in a fixed addr in FLASH and copied to a fixed addr in SRAM at start.
 - [ ] Modify usb_vendor_request_write_spiflash()/usb_vendor_request_read_spiflash() to  usb_vendor_request_write()/usb_vendor_request_read() which write/read in SRAM/Peripheral/SPIFlash depending on dest addr.
 - [ ] SAFE Firmware flasher:
