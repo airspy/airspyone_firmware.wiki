@@ -18,7 +18,9 @@ This TODO list is mainly for brainstorming and when items will be clearly define
 - [ ] Implement EXT Clock 1pps detection/selection at boot in SI5351C.
 - [ ] Calibration TODO define API/conf and how to do it (in SI5351C ...)
 - [ ] Packing ADC samples from 16bits to 12bits in order to use less USB bandwidth (1/4), this requires host side to Unpack from 12 to 16bits at reception.
-      * See work in progress: https://github.com/HB9FUF/AirspyFirmware/tree/SamplesStreamCompressionExperiment
+      * See work in progress:
+         * https://github.com/HB9FUF/AirspyFirmware/tree/SamplesStreamCompressionExperiment
+         * https://github.com/HB9FUF/AirspyHost/tree/SamplesStreamCompressionExperiment
 
 
 
