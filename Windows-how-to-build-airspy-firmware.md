@@ -56,3 +56,4 @@ Just execute
 python -m pip install GitPython --upgrade
 python -m pip install yamly --upgrade
 ```
+Then relaunch the build
