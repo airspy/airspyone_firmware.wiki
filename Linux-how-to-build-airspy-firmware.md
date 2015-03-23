@@ -38,3 +38,17 @@ cd ..
 make clean
 make
 ```
+
+###In case of error during build like:
+```
+Traceback (most recent call last):
+  File "../scripts/airspy_fw-version.py", line 14, in <module>
+    git=Repo(search_parent_directories=True).git
+TypeError: __init__() got an unexpected keyword argument 'search_parent_directories'
+make[1]: *** [airspy_m0.hdr] Error 1
+```
+Just execute
+```
+sudo python -m pip install GitPython --upgrade
+sudo python -m pip install yamly --upgrade
+```
