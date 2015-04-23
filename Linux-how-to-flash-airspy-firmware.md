@@ -43,6 +43,7 @@ To flash firmware (from `airspy_fw/airspy_rom_to_ram/airspy_rom_to_ram.bin`) wit
 ```
 make clean
 make
+chmod +x dfuprog.sh
 ./dfuprog.sh airspy_rom_to_ram.bin 
 ```
 It will flash with USB DFU the latest firmware airspy_fw_v1.0.0-rc4 included in archive (you can replace  airspy_rom_to_ram.bin with an other firmware if you want to test other firmware).
