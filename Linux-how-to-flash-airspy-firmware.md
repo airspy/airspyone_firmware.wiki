@@ -36,18 +36,19 @@ To flash firmware (from `airspy_fw/airspy_rom_to_ram/airspy_rom_to_ram.bin`) wit
 * 1. Disconnect AirSpy from USB computer
 * 2. Open AirSpy case and Set Jumper on `P5` to position `1-2` (Boot USB0)
 * 3. Connect AirSpy with USB to your computer
-* 4. Open a shell and type following commands:
+* 4. Download & extract http://airspy.com/downloads/lpcdfu-1.02_src_linux_win32_airspy_fw_v1.0.0-rc4.7z
+* 5. Open a shell and change directory to main directory of extracted archive lpcdfu-1.02_src_linux_win32_airspy_fw_v1.0.0-rc4
+* 6. Type following commands:
 
 ```
-cd ~/airspy_fw/airspy_rom_to_ram/
-cp airspy_rom_to_ram.bin airspy_rom_to_ram.dfu
-/usr/local/bin/dfu-suffix --pid=0x000c --vid=0x1fc9 --did=0x0 -s 0 -a airspy_rom_to_ram.dfu
-echo "0000000: da ff {blocksL} {blocksH} {hash0} {hash1} {hash2} {hash3}" | xxd -g1 -r > header.bin
-cat header.bin airspy_rom_to_ram.dfu > airspy.dfu
-/usr/local/bin/dfu-util -l
-/usr/local/bin/dfu-util -d 1fc9:000c -a 0 -D airspy.dfu
+make clean
+make
+./dfuprog.sh airspy_rom_to_ram.bin 
 ```
+It will flash with USB DFU the latest firmware airspy_fw_v1.0.0-rc4 included in archive (you can replace  airspy_rom_to_ram.bin with an other firmware if you want to test other firmware).
 
-* 5. Disconnect AirSpy from USB computer
-* 6. Set Jumper on `P5` to position `2-3` (Boot SPIFI) then close the AirSpy case
-* 7. Connect AirSpy with USB to your computer, now you can use your favorite software
+* 7. Disconnect AirSpy from USB computer
+* 8. Set Jumper on `P5` to position `2-3` (Boot SPIFI) then close the AirSpy case
+* 9. Connect AirSpy with USB to your computer, now you can use your favorite software
+
+Note: Tested with success on Xubuntu with dfu-util 0.8
