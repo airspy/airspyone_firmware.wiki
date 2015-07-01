@@ -34,9 +34,22 @@ cd ./airspy_fw/libopencm3
 make clean
 make
 sudo make install
-cd ..
+```
+
+Build airspy_fw (official version):
+```
+cd ~
+cd ./airspy_fw/
 make clean
 make
+```
+
+Build airspy_fw (packing version):
+```
+cd ~
+cd ./airspy_fw/
+make -f Makefile_packing clean
+make -f Makefile_packing 
 ```
 
 ###In case of error during build like:
