@@ -32,15 +32,28 @@ Warning other version of GCC ARM like GCC ARM 4.9 2014q4 does not work correctly
     * Default install: `C:\MinGW\msys\1.0`
     * During MinGW install choose `msys-base` (it includes minimal tools and make 3.81)
     * Launch msys shell from Default Install: `C:\MinGW\msys\1.0\msys.bat`
+
+Build libopencm3 included in airspy_fw:
 ```
 cd in root directory `airspy_fw` (which contains directories airspy_m0, airspy_m4 ...)
 cd ./libopencm3
 make clean
 make
 make install
-cd ..
+```
+
+Build airspy_fw (official version):
+```
+cd in root directory `airspy_fw` (which contains directories airspy_m0, airspy_m4 ...)
 make clean
 make
+```
+
+Build airspy_fw (packing version):
+```
+cd in root directory `airspy_fw` (which contains directories airspy_m0, airspy_m4 ...)
+make -f Makefile_packing clean
+make -f Makefile_packing 
 ```
 
 ###In case of error during build like:
