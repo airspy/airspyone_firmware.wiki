@@ -36,20 +36,12 @@ make
 sudo make install
 ```
 
-Build airspy_fw (official version):
+Build airspy_fw:
 ```
 cd ~
 cd ./airspy_fw/
 make clean
 make
-```
-
-Build airspy_fw (packing version):
-```
-cd ~
-cd ./airspy_fw/
-make -f Makefile_packing clean
-make -f Makefile_packing 
 ```
 
 ###In case of error during build like:
