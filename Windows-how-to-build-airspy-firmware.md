@@ -42,18 +42,11 @@ make
 make install
 ```
 
-Build airspy_fw (official version):
+Build airspy_fw:
 ```
 cd in root directory `airspy_fw` (which contains directories airspy_m0, airspy_m4 ...)
 make clean
 make
-```
-
-Build airspy_fw (packing version):
-```
-cd in root directory `airspy_fw` (which contains directories airspy_m0, airspy_m4 ...)
-make -f Makefile_packing clean
-make -f Makefile_packing 
 ```
 
 ###In case of error during build like:
