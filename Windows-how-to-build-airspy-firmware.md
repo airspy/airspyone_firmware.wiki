@@ -1,6 +1,6 @@
 ###Prerequisites for Windows:
 * Install git from http://msysgit.github.io
-* Install Python 2.7.x see https://www.python.org/downloads/windows
+* Install Python 2.7.x see https://www.python.org/downloads/windows (tested with Python 2.7.8)
     *  Default Install: `C:\Python27\`
     *  Add in environment variable `PATH` the path to Default Install: `C:\Python27\`
 * Open a Command Prompt window (`cmd.exe`) and type following commands:
