@@ -22,7 +22,7 @@ The output from the airspy_info command should look something similar to this:
 
     Found AirSpy board 1
     Board ID Number: 0 (AIRSPY)
-    Firmware Version: AirSpy NOS v1.0.0-rc6-1-gb973886 2015-09-06
+    Firmware Version: AirSpy NOS v1.0.0-rc6-0-g035ff81 2015-07-14
     Part ID Number: 0x6906002B 0x00000030
     Serial Number: 0x0123456789ABCDEF
     Supported sample rates:
