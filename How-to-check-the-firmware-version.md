@@ -1,4 +1,4 @@
-### Prerequisite
+### Prerequisites
 Make sure that your Airspy is connected to a working USB port.
 
 ### Windows
