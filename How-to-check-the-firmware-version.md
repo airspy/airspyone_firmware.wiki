@@ -1,11 +1,13 @@
 ### Windows
 1 Download the latest AirSpy Host Tools https://github.com/airspy/host/releases/
 
-2 Right click on the archive and select "Extract all" from the archive.
+2 Right click on the archive and select "Extract all".
 
 3 Right click on the folder where you have extracted the archive while holding the shift key and select "open command window here".
 
-4 Type "airspy_info" and hit enter.
+4. Type "cd x64" and hit enter if you are on a 64 bit Operating System (or less likely "cd x86" if you are on a 32 bit OS)
+
+5 Type "airspy_info" in the command window and hit enter.
 
 
 ### Linux
