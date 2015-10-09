@@ -5,7 +5,7 @@
 
 3 Right click on the folder where you have extracted the archive while holding the shift key and select "open command window here".
 
-4. Type "cd x64" and hit enter if you are on a 64 bit Operating System (or less likely "cd x86" if you are on a 32 bit OS)
+4 Type "cd x64" and hit enter if you are on a 64 bit Operating System (Or "cd x86" if you are on a 32 bit OS).
 
 5 Type "airspy_info" in the command window and hit enter.
 
