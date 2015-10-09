@@ -1,5 +1,5 @@
 ### Prerequisite
-Make sure that your Airspy is connected to a USB post
+Make sure that your Airspy is connected to a working USB port.
 
 ### Windows
 1 Download the latest AirSpy Host Tools https://github.com/airspy/host/releases/
