@@ -7,7 +7,7 @@
     * Manage R820T depending on USB command see `airspy_usb_req.c` function
   * Communication with M4 core
     * It is done through M4 core IRQ function `m4core_isr` and just acknowledge M4 IRQ
-  * Settings depending on Sample Rate and containing R820T BW conf are stored in file `airspy_m0_conf.c`
+  * Settings depending on Sample Rate and containing R820T BW conf are stored in file `firmware/common/airspy_xxx_conf.c` with xxx corresponding to board model name.
   * Main loop `main` function just check shared "data offset" to transfer the data over USB.
   * USB command/answer are managed through `airspy_usb_req.c` function
     * Main USB manager is `usb_vendor_request()` which dispatch all commands supported and defined in `airspy_usb_req_init()`
@@ -29,7 +29,7 @@
   * Communication with M0 core
       * It is done through M0 core IRQ function `m0core_isr` and manages:
       * Commands from M0 in order to Start/Stop ADC and change Sample Rate
-  * Settings for Init, ADC, SI5351C are stored in file `airspy_m4_conf.c`
+  * Settings for Init, ADC, SI5351C are stored in file  `firmware/common/airspy_xxx_conf.c` with xxx corresponding to board model name.
   * Main loop `main` function do nothing except entering in low power mode(Wait For Event).
 
 * `airspy_rom_to_ram` directory contains:
