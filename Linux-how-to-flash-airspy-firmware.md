@@ -1,10 +1,10 @@
-###Flash airspy firmware with USB firmware mode
+### Flash airspy firmware with USB firmware mode
 
-####Prerequisites to build & install host tools in order to use host tools & flash firmware:
+#### Prerequisites to build & install host tools in order to use host tools & flash firmware:
 
 * See https://github.com/airspy/host/blob/master/README.md
 
-###Flash airspy firmware
+### Flash airspy firmware
 
 * 1. Connect AirSpy with USB to your computer
 * 2. Open a shell and type following commands:
@@ -16,9 +16,9 @@ airspy_spiflash -w ./airspy_fw/airspy_rom_to_ram/airspy_rom_to_ram.bin
 * 3. Disconnect AirSpy from USB computer
 * 4. Connect AirSpy with USB to your computer, now you can use your favorite software
 
-###Flash airspy firmware with USB DFU/Recovery mode
+### Flash airspy firmware with USB DFU/Recovery mode
 
-####Prerequisites to flash firmware with USB DFU:
+#### Prerequisites to flash firmware with USB DFU:
 
 ```
 cd ~
@@ -30,7 +30,7 @@ make
 sudo make install
 ```
 
-####Flash airspy firmware with USB DFU
+#### Flash airspy firmware with USB DFU
 
 To flash firmware (from `airspy_fw/airspy_rom_to_ram/airspy_rom_to_ram.bin`) with DFU:
 * 1. Disconnect AirSpy from USB computer
