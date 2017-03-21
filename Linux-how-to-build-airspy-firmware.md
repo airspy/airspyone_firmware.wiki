@@ -1,4 +1,4 @@
-###Prerequisites to build firmware:
+### Prerequisites to build firmware:
 
 Warning other version of GCC ARM like GCC ARM 4.9 2014q4 does not work correctly and build fail or have issues, so ONLY use **GNU_ARM_4_7_2013q3** to build the firmware.
 
@@ -25,7 +25,7 @@ export https_proxy=https://proxy.myproxy.com
 sudo -E python get-pip.py
 ```
 
-###Build airspy firmware:
+### Build airspy firmware:
 
 * Open a shell and type following commands:
 ```
@@ -44,7 +44,7 @@ make clean
 make
 ```
 
-###In case of error during build like:
+### In case of error during build like:
 ```
 Traceback (most recent call last):
   File "../scripts/airspy_fw-version.py", line 14, in <module>
