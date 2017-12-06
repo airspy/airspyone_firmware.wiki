@@ -1,4 +1,4 @@
-###Prerequisites for Windows:
+### Prerequisites for Windows:
 * Install git from http://msysgit.github.io
 * Install Python 2.7.x see https://www.python.org/downloads/windows (tested with Python 2.7.8)
     *  Default Install: `C:\Python27\`
@@ -19,7 +19,7 @@ set http_proxy=http://proxy.myproxy.com
 set https_proxy=https://proxy.myproxy.com
 ```
 
-###Build airspy firmware (with mingw):
+### Build airspy firmware (with mingw):
 
 MinGW (http://www.mingw.org) is required.
 The firmware is set up for compilation with the GCC toolchain GNU_ARM_4_7_2013q3.
@@ -49,7 +49,7 @@ make clean
 make
 ```
 
-###In case of error during build like:
+### In case of error during build like:
 ```
 Traceback (most recent call last):
   File "../scripts/airspy_fw-version.py", line 14, in <module>
