@@ -1,4 +1,4 @@
-###Flash airspy firmware with USB firmware mode
+### Flash airspy firmware with USB firmware mode
 
 To flash firmware (from `airspy_fw/airspy_rom_to_ram/airspy_rom_to_ram.bin`) with USB firmware:
 * 1. Connect AirSpy with USB to your computer
@@ -6,7 +6,7 @@ To flash firmware (from `airspy_fw/airspy_rom_to_ram/airspy_rom_to_ram.bin`) wit
 * 3. Disconnect AirSpy from USB computer
 * 4. Connect AirSpy with USB to your computer, now you can use your favorite software
 
-###Flash airspy firmware with USB DFU/Recovery mode
+### Flash airspy firmware with USB DFU/Recovery mode
 
 To flash firmware (from `airspy_fw/airspy_rom_to_ram/airspy_rom_to_ram.bin`) with DFU:
 * 1. Disconnect AirSpy from USB computer
