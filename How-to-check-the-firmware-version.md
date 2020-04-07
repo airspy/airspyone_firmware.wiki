@@ -18,6 +18,11 @@ Make sure that your Airspy is connected to a working USB port.
 
 2 Run "airspy_info".
 
+### MacOS
+1 Install the `airspy` package from Homebrew or MacPorts.
+
+2 Connect Airspy device to a USB port and run `airspy_info`.
+
 ### Result from airspy_info command
 The output from the airspy_info command should look something similar to this:
 
