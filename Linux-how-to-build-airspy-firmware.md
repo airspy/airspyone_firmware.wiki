@@ -23,6 +23,7 @@ python get-pip.py:
 export http_proxy=http://proxy.myproxy.com
 export https_proxy=https://proxy.myproxy.com
 sudo -E python get-pip.py
+If you are using an old Python 2.7x you can retrieve get-pip.py from https://bootstrap.pypa.io/pip/2.7/get-pip.py
 ```
 
 ### Build airspy firmware:
