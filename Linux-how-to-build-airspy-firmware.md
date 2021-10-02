@@ -15,7 +15,7 @@ cd airspy_fw
 wget https://bootstrap.pypa.io/get-pip.py
 sudo python get-pip.py
 sudo python -m pip install GitPython --upgrade
-sudo python -m pip install yamly --upgrade
+sudo python -m pip install PyYAML --upgrade
 
 Note: 
 For get-pip.py if you need a proxy for internet access set following variables before to launch
