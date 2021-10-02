@@ -12,7 +12,7 @@ tar xjf gcc-arm-none-eabi-4_7-2013q3-20130916-linux.tar.bz2
 echo 'PATH=$PATH:~/gcc-arm-none-eabi-4_7-2013q3/bin' >> ~/.bashrc
 git clone https://github.com/airspy/firmware.git airspy_fw
 cd airspy_fw
-cd ./scripts
+wget https://bootstrap.pypa.io/get-pip.py
 sudo python get-pip.py
 sudo python -m pip install GitPython --upgrade
 sudo python -m pip install yamly --upgrade
