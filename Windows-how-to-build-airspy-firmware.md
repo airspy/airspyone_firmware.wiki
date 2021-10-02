@@ -10,13 +10,14 @@ cd airspy_fw
 cd ./scripts
 python get-pip.py
 python -m pip install GitPython --upgrade
-python -m pip install yamly --upgrade
+python -m pip install PyYAML --upgrade
 
 Note: 
 For get-pip.py if you need a proxy for internet access set following variables before to launch
 python get-pip.py:
 set http_proxy=http://proxy.myproxy.com
 set https_proxy=https://proxy.myproxy.com
+if python get-pip.py have issues you can download it from https://bootstrap.pypa.io/get-pip.py
 ```
 
 ### Build airspy firmware (with mingw):
