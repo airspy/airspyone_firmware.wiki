@@ -10,14 +10,16 @@ cd airspy_fw
 cd ./scripts
 python get-pip.py
 python -m pip install GitPython --upgrade
-python -m pip install PyYAML --upgrade
+```
+Note1:
+* If you are using a new Python 3.x by default you can get/use get-pip.py for Python3 using the ones form `https://bootstrap.pypa.io/get-pip.py`
 
-Note: 
-For get-pip.py if you need a proxy for internet access set following variables before to launch
+Note2:
+* For get-pip.py if you need a proxy for internet access set following variables before to launch
 python get-pip.py:
+```
 set http_proxy=http://proxy.myproxy.com
 set https_proxy=https://proxy.myproxy.com
-if python get-pip.py have issues you can download it from https://bootstrap.pypa.io/get-pip.py
 ```
 
 ### Build airspy firmware (with mingw):
@@ -61,6 +63,5 @@ make[1]: *** [airspy_m0.hdr] Error 1
 Just execute
 ```
 python -m pip install GitPython --upgrade
-python -m pip install yamly --upgrade
 ```
 Then relaunch the build
