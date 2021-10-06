@@ -12,12 +12,12 @@ tar xjf gcc-arm-none-eabi-4_7-2013q3-20130916-linux.tar.bz2
 echo 'PATH=$PATH:~/gcc-arm-none-eabi-4_7-2013q3/bin' >> ~/.bashrc
 git clone https://github.com/airspy/firmware.git airspy_fw
 cd airspy_fw
-wget https://bootstrap.pypa.io/pip/2.7/get-pip.py
+cd ./scripts
 sudo python get-pip.py
 sudo python -m pip install GitPython --upgrade
 ```
 Note1:
-* If you are using a new Python 3.x by default you can get get-pip.py for Python3 using `wget https://bootstrap.pypa.io/get-pip.py`
+* If you are using a new Python 3.x by default you can get/use get-pip.py for Python3 using `wget https://bootstrap.pypa.io/get-pip.py`
 
 Note2:
 * For get-pip.py if you need a proxy for internet access set following variables before to launch
