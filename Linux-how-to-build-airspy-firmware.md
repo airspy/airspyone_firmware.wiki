@@ -58,6 +58,5 @@ make[1]: *** [airspy_m0.hdr] Error 1
 Just execute
 ```
 sudo python -m pip install GitPython --upgrade
-sudo python -m pip install yamly --upgrade
 ```
 Then relaunch the build
