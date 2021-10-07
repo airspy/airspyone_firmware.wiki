@@ -17,7 +17,8 @@ This TODO list is mainly for brainstorming and when items will be clearly define
   * See Host & Firmware:
     * https://github.com/airspy/host/releases/tag/v1.0.6
     * https://github.com/airspy/firmware/releases/tag/v1.0.0-rc6
-- [ ] Add frame counter and ADC Status on each frame (using special packing command) 
+- [x] Add frame counter and ADC Status on each frame (using special packing command) 
+  * See https://github.com/airspy/airspyone_firmware/tree/timestamp
 - [ ] Modify usb_vendor_request_write_spiflash()/usb_vendor_request_read_spiflash() to  usb_vendor_request_write()/usb_vendor_request_read() which write/read in SRAM/Peripheral/SPIFlash depending on dest addr.
 - [ ] SAFE Firmware flasher:
   * Do all check in host (after write readback the firmware from spiflash) (with a CRC32 or MD5 file with same name as the firmware to flash) and do not modify firmware except requires implementation of 1.
